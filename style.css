@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.ota {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+
+.bola {
+    width: 300px;
+    background-color: rgb(56, 62, 60);
+    text-align: center;
+    padding-top: 10px;
+    border-radius: 20px;
+    color: rgb(166, 166, 166);
+}
+
+
+.bola p {
+    margin-top: 5px;
+}
+
+
+.price-1 {
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(210, 255, 106);
+    text-align: right;
+    margin-right: 20px;
+    margin-top: 20px;
+}
